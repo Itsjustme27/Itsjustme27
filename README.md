@@ -1,59 +1,59 @@
-# Hi, I'm Prayush 👋
+<div align="center">
 
-> **Offensive security,Threat Hunting & detection engineering** — I break things at the kernel level, and build the detections that catch them.
+# Prayush Hada
 
-- 🔭 **Currently:** Linux kernel internals, vulnerability research & exploit development
-- 🛡️ **Also in my wheelhouse:** detection engineering & SIEM (Splunk, LogPoint, FortiSIEM, LogRhythm) and eBPF runtime security with Falco
-- ✍️ **I write about it:** deep-dive exploit walkthroughs on [my blog](https://prayush.hashnode.dev)
-- 💬 **Ask me about:** memory-corruption bugs, Linux internals, or turning an exploit into a detection
-- 🤝 **Open to:** security research, CTFs & open-source tooling
+**Vulnerability Researcher · Linux Kernel Internals · CTF Player**
 
-## 🔗 Connect
+*Break it at the kernel level. Build the detection that catches it.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/prayush-hada-6b0357277)
-[![Blog](https://img.shields.io/badge/Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://prayush.hashnode.dev)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:reachprayush@gmail.com)
+<a href="https://prayush.hashnode.dev"><img src="https://img.shields.io/badge/Blog-prayush.hashnode.dev-A78BFA?style=for-the-badge&labelColor=0D1117&logo=hashnode&logoColor=white" alt="Hashnode Blog"></a>
+<a href="https://linkedin.com/in/prayush-hada-6b0357277"><img src="https://img.shields.io/badge/LinkedIn-Prayush%20Hada-A78BFA?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:reachprayush@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-A78BFA?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://img.shields.io/badge/Kathmandu-Nepal-A78BFA?style=for-the-badge&labelColor=0D1117" alt="Kathmandu, Nepal">
 
-## 🧰 Tech & Tooling
+</div>
 
-**Systems & Languages**
+---
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
-![Assembly](https://img.shields.io/badge/x86--64%20Assembly-525252?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+## 👋 About
 
-**Offensive & Reverse Engineering**
+- **Vulnerability research & low-level security** — I dig into Linux kernel internals, eBPF, memory-corruption bugs, and exploit development to understand how systems fail under the hood
+- **Detection engineering & SOC roots** — Former SOC analyst experienced in threat hunting, SIEM operations, and detection rules across **LogPoint**, **FortiSIEM**, **LogRhythm**, **Splunk**, and **Wazuh**
+- **CTF & community** — Co-founder of **Yeti Cyber Operations** and competitor with **Y3ti@Sec** across reverse engineering, binary exploitation, forensics, and cloud security
+- **Technical writing** — Deep-dive writeups, low-level packet crafting, and exploit walkthroughs on **[prayush.hashnode.dev](https://prayush.hashnode.dev)**
+- **Open to** — Security research, kernel/eBPF collaborations, CTFs, and open-source tooling
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214F7B?style=flat-square&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![radare2](https://img.shields.io/badge/radare2-1D1D1D?style=flat-square)
-![GDB](https://img.shields.io/badge/GDB-A42E2B?style=flat-square&logo=gnu&logoColor=white)
+> [!IMPORTANT]
+> Every offensive tool, packet crafter, and exploit research repository here is strictly for **authorized testing, isolated labs, and education**. Never run these against systems you do not own or lack explicit written permission to test.
 
-**Detection & Blue Team**
+## 🧰 Skills & toolbox
 
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![LogPoint](https://img.shields.io/badge/LogPoint-0F62FE?style=flat-square)
-![FortiSIEM](https://img.shields.io/badge/FortiSIEM-EE3124?style=flat-square&logo=fortinet&logoColor=white)
-![LogRhythm](https://img.shields.io/badge/LogRhythm-1D1D1D?style=flat-square)
-![Falco](https://img.shields.io/badge/Falco%20(eBPF)-00AEC7?style=flat-square&logo=falco&logoColor=white)
+| Domain | Focus | Tools |
+|:---|:---|:---|
+| 🔴 **Offensive & RE** | Exploitation, binary analysis & packet crafting | GDB · radare2 · objdump · strace · Metasploit · Burp Suite · Nmap · Wireshark · Kali Linux |
+| 🟣 **Detection & Blue Team** | SIEM, threat hunting & runtime security | LogPoint · FortiSIEM · LogRhythm · Splunk · Wazuh · Falco (eBPF) · FortiGate · Palo Alto · F5 BIG-IP ASM |
+| 🟢 **Systems & Kernel** | Internals, debugging & networking labs | Linux · eBPF · libpcap · raw sockets · Docker · VirtualBox · MikroTik · Juniper · Cisco |
+| ⚙️ **Languages** | Low-level tooling & automation | C · C++ · Rust · Python · Bash · x86-64 Assembly · Node.js |
 
-## ✍️ Latest Blog Post
-<!-- BLOG-POST-LIST:START -->
-📝 [Breaking the Trust Boundary: AWS Cognito Guest-to-Authenticated Role Escalation Write up](https://prayush.hashnode.dev/breaking-the-trust-boundary-aws-cognito-guest-to-authenticated-role-escalation-write-up)
-<!-- BLOG-POST-LIST:END -->
+## 🏆 Projects
 
-## 📊 GitHub Stats
+| Type | Project | Focus |
+|:---|:---|:---|
+| **Tool** | [arp-toolkit](https://github.com/Itsjustme27) | Low-level ARP spoofing and monitoring utilities (`arp_spoof` / `arp_monitor`) built from scratch in C with raw sockets & `libpcap` |
+| **Tool** | [DNS_TOOL](https://github.com/Itsjustme27) | Raw DNS packet crafter and network analysis utility written in C |
+| **Tool** | [LAN2LANd](https://github.com/Itsjustme27) | Cross-platform local area network file transfer utility built in Rust |
+| **Full-Stack** | [yetinelv2](https://github.com/Itsjustme27) | Custom mini-SIEM built with Node.js, React, WebSockets, and SQLite featuring custom syslog/auth parsers and a JSON detection rule engine |
+| **Research** | **Guardsix / LogPoint Disclosure (LP-78825)** | Responsible disclosure of missing rate limiting on SIEM incident write endpoints — patched in v8.0.0.1 GA with researcher credit |
+| **Writeups** | [Mon Blogue / Hashnode](https://prayush.hashnode.dev) | Technical articles on raw packet crafting, cloud escalation, and CTF writeups |
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Itsjustme27&theme=dracula&hide_border=true)](https://git.io/streak-stats)
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Itsjustme27&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+## 📊 GitHub stats
 
-## 🏆 Trophies
+<p align="center">
+  <img src="https://github-readme-stats-rho-two.vercel.app/api?username=Itsjustme27&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&include_all_commits=true" width="49%" alt="GitHub stats">
+  <img src="https://streak-stats.demolab.com/?user=Itsjustme27&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakNum=C9D1D9&currStreakLabel=A78BFA&sideNums=C9D1D9&sideLabels=C9D1D9&dates=C9D1D9" width="49%" alt="GitHub streak">
+</p>
+<p align="center">
+  <img src="https://github-readme-stats-rho-two.vercel.app/api/top-langs/?username=Itsjustme27&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" width="42%" alt="Top languages">
+</p>
+---
 
-![GitHub trophies](https://github-profile-trophy.vercel.app/?username=Itsjustme27&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7)
